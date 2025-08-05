@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ANN PAGE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Lobster&display=swap" rel="stylesheet">
+  <style type="text/css">
+    body{
+      background-image: url(imagenes/img_font.png);
+      background-size: cover;
+      background-position: center 30%;
+      background-repeat: no-repeat;
+
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      color: #4e4585;
+      margin: 20px;
+      text-align: center;
+
+    }
+    @keyframes entrada{
+      from {text-align: right;}
+      to {text-align: left;}
+    }
+    h1 {
+      font-size: 70px ;
+      color: #f0acf9;
+      text-align: left;
+      text-shadow: 3px 3px 5px rgba(0,0,0,0.3);
+      animation-name: entrada;
+      animation-duration: 2s;
+
+    }
+    h2 {
+      font-size: 30px;
+      color: #97d8f1;
+      text-align: right;
+      margin: 20px;
+      border-bottom: 5px solid  #97d8f1;
+
+    }
+    p{ 
+      font-size:20px;
+      color:  #97d8f1;
+      text-align: left;
+
+    }
+    a {
+      color: #f0acf9;
+      font-size: 20px;
+      text-decoration: none;
+      border: 5px solid #8e44ad;
+      padding: 5px 10px;
+      border-radius: 30px;
+      display: inline-block;
+      margin: 10px;
+      transition: background-color 0.3s, color 0.3s;}
+
+    a:hover {
+      background-color: #8e44ad;
+      color: #fff;
+    }
+    .boton{
+      color: #fff;
+      background-color: #bbb1cb;
+      font-size: 20px;
+      padding: 5px 10px;
+      border-radius: 30px;
+      box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+      letter-spacing: 2px;
+    }
+
+    .boton:hover {
+      background-color: #56e1db;
+      color: #fff;
+    }
+
+    img, video, audio {
+      margin: 20px auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    img {
+      width: 300px;
+      filter: blur(10px) grayscale(100%);
+      transition: filter 0.5s ease-out;
+      cursor: pointer;
+    }
+
+    img:hover {
+      filter: blur(0px) grayscale(0%);
+    }
+
+    video {
+      width: 600px;
+    }
+    #contenedor_imagenes{
+      text-align: center;
+      display: flex;
+        flex-direction: row;
+        align-content: flex-start;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-around;
+      margin: 10px auto;
+      background: linear-gradient(to bottom right, #f0acf9, #97d8f1);
+      width: 80%;
+      height: 80%;
+      border-radius: 30px 30px;
+    }
+
+    .imagen{
+      background-color: #bbb1cb;
+      width: 23%;
+      margin: 20px;
+      padding: 0px;
+      overflow: hidden;
+      display: inline-table;
+      border-radius: 30px 30px;
+      transition: transform 0.5s ease;
+      transform: perspective(200px);
+    }
+
+    .imagen:hover {
+      transform: perspective(500px) translateY(-10px);
+    }
+
+    .chewy-regular {
+      font-family: "Chewy", system-ui;
+      font-weight: 400;
+      font-style: normal;
+    }
+    .celular {
+      display: none;
+    }
+    .compu {
+      display: none;
+    }
+    /* escritorio */
+    @media screen and (min-width: 1024px) {
+      .compu {
+        display: block;}
+    }
+    /*celular*/
+    @media screen and (max-width: 1023px) {
+      .celular {
+        display: block;}
+    }
+
+    /* Estilos modal combinados */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 999;
+      padding-top: 60px;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0,0,0,0.8);
+    }
+
+    .modal-content {
+      margin: auto;
+      display: block;
+      max-width: 80%;
+      max-height: 80%;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(255,255,255,0.5);
+      filter: none !important; /* Aquí quitamos blur y grayscale */
+    }
+
+    .close {
+      position: absolute;
+      top: 20px;
+      right: 35px;
+      color: #fff;
+      font-size: 40px;
+      font-weight: bold;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .close:hover {
+      color: #ccc;
+    }
+    .img-normal {
+  width: auto;
+  filter: none !important;
+  transition: none;
+  cursor: default;
+}
+
+  </style>
+</head>
+<body>
+  <h3 class="celular">Hola, soy un huevo de pascua</h3>
+  <h3 class="compu">HOLA, SOY UN HUEVO DE PASCUA</h3>
+  <h1 class="chewy-regular">ANN DRAW</h1>
+  <div style="display: flex; align-items: center; gap: 15px;">
+  <h2 class="chewy-regular" style="margin: 0;">Sobre su Humilde servidor.</h2>
+  <img src="imagenes/mifoto.png" alt="Foto de Ann" class="img-normal" style="height: 250px; border-radius: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">
+</div>
+
+  <p class="chewy-regular">Hola, soy Ann un estudiante(Momentaneamente) en la carrera de Animacion y Arte Digital, me enfoco en un estilo mas cartoon, espero mis dibujitos feos le gusten, espero algun día vivir de esto denme dinero porfavor lo necesito mucho, les dejo cosas para que tengan una idea de mi.</p>
+  <a href="https://www.youtube.com/@AnnDrawns" target="_blank">Mi YouTube</a>
+  <a href="https://www.instagram.com/_pig_on_the_moon/" class="boton" target="_blank">Instagram de Mi novia</a>
+  <a href="https://www.instagram.com/ann_cast34/" target="_blank">Mi instagram</a>
+  <a id="Portafolio" href="Portafolio.html" class="boton">Portafolio</a>
+  <h2 class="chewy-regular">Un poco de mi arte 3r mundista</h2>
+  <div id="contenedor_imagenes">
+    <div class="imagen"><img src="imagenes/img2.png" alt="Arte 2"></div>
+    <div class="imagen"><img src="imagenes/img3.png" alt="Arte 3"></div>
+    <div class="imagen"><img src="imagenes/img4.png" alt="Arte 4"></div>
+    <div class="imagen"><img src= "imagenes/img5.png" alt="Arte 5"></div>
+    <div class="imagen"><img src="imagenes/img6.png" alt="Arte 6"></div>
+    <div class="imagen"><img src="imagenes/img7.png" alt="Arte 7"></div>
+    <div class="imagen"><img src="imagenes/img8.png" alt="Arte 8"></div>
+     <div class="imagen"><img src="imagenes/img9.png" alt="Arte 9"></div>
+      <div class="imagen"><img src="imagenes/img1.png" alt="Arte 1"></div>
+    
+    
+  </div>
+  <audio autoplay loop controls>
+    <source src="sonidos/sfont2.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Modal para imagen ampliada -->
+  <div id="myModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="imgModal" alt="Imagen ampliada">
+  </div>
+
+  <script>
+    // Obtener elementos del modal
+    const modal = document.getElementById("myModal");
+    const modalImg = document.getElementById("imgModal");
+    const closeBtn = document.getElementsByClassName("close")[0];
+
+    // Seleccionar todas las imágenes dentro de #contenedor_imagenes
+    const images = document.querySelectorAll("#contenedor_imagenes img");
+
+    images.forEach(img => {
+      img.addEventListener("click", () => {
+        modal.style.display = "block";
+        modalImg.src = img.src;  // Muestra la misma imagen pero en grande
+        modalImg.alt = img.alt;
+      });
+    });
+
+    // Cerrar modal al hacer click en la X
+    closeBtn.onclick = () => {
+      modal.style.display = "none";
+    };
+
+    // Cerrar modal al hacer click fuera de la imagen
+    window.onclick = (event) => {
+      if (event.target === modal) {
+        modal.style.display = "none";
+      }
+    };
+  </script>
+  <h2 class="chewy-regular">Un último mensaje visual</h2>
+<video controls autoplay muted loop>
+  <source src="videos/mi_video.mp4" type="video/mp4">
+  Tu navegador no soporta videos HTML5.
+</video>
+
+
+</body>
+</html>
+
